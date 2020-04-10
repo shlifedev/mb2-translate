@@ -13,7 +13,7 @@ namespace MBKoreanFont
 
     public class AuthClient
     {
-        public static string TargetIP = "127.0.0.1";
+        public static string TargetIP = "000.000.000.000";
         public static string key
         {
             get
